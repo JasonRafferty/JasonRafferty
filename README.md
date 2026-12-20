@@ -10,6 +10,9 @@ Tutor and developer. I build web apps, desktop tools and AI-assisted dev tooling
 | [**Simmer**](https://github.com/JasonRafferty/simmer) | Shared, mobile-first recipe book and meal planner that sends shopping lists to Tally |
 | [**App Drawer**](https://github.com/JasonRafferty/app-drawer) | Personal launcher for my home-server apps and project links |
 | [**Backspin**](https://github.com/JasonRafferty/backspin) | Spinning record player for your desktop with Spotify album art and quick skip (macOS/Windows) |
+| [**Stackwise**](https://github.com/JasonRafferty/stackwise) | Phone-first quiz PWA for learning system architecture, networking, DevOps, infra and automation |
+| [**Aprendé**](https://github.com/JasonRafferty/aprende) | Phone-first phrasebook PWA for learning Argentinian Spanish: voseo, lunfardo and everyday phrases |
+| [**Writing Desk**](https://github.com/JasonRafferty/writing-desk) | Private two-person editing desk: send a piece, get notes back like Word comments, accept or decline, repeat |
 | [**Claudex Monitor**](https://github.com/JasonRafferty/claudex-monitor) | Desktop widget showing Claude Code and Codex usage side by side |
 
 ## 🌐 Websites
