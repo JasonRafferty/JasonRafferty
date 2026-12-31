@@ -12,6 +12,8 @@ Tutor and developer. I build web apps, desktop tools and AI-assisted dev tooling
 | [**Backspin**](https://github.com/JasonRafferty/backspin) | Spinning record player for your desktop with Spotify album art and quick skip (macOS/Windows) |
 | [**Stackwise**](https://github.com/JasonRafferty/stackwise) | Phone-first quiz PWA for learning system architecture, networking, DevOps, infra and automation |
 | [**Aprendé**](https://github.com/JasonRafferty/aprende) | Phone-first phrasebook PWA for learning Argentinian Spanish: voseo, lunfardo and everyday phrases |
+| [**Chalk Up**](https://github.com/JasonRafferty/chalk-up) | Phone-first app for logging tutoring lessons, tracking payments and copying ready-made payment messages |
+| **Knightly** | Personal chess coach that reviews my chess.com blitz games, finds the patterns behind my mistakes and turns them into practice |
 | [**Writing Desk**](https://github.com/JasonRafferty/writing-desk) | Private two-person editing desk: send a piece, get notes back like Word comments, accept or decline, repeat |
 | [**Claudex Monitor**](https://github.com/JasonRafferty/claudex-monitor) | Desktop widget showing Claude Code and Codex usage side by side |
 
